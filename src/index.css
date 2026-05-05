@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Georgia:ital,wght@0,400;1,400;1,700&display=swap');
+
+@theme {
+  --font-serif: "Georgia", serif;
+  --font-sans: "Helvetica Neue", "Arial", sans-serif;
+  
+  --color-natural-bg: #F8F5F2;
+  --color-natural-header: #8B7E74;
+  --color-natural-accent: #D4A373;
+  --color-natural-secondary: #E7EAE0;
+  --color-natural-text: #5D5C55;
+  --color-natural-paper: #FDFBF7;
+}
+
+body {
+  @apply bg-natural-bg text-natural-text font-sans;
+}
